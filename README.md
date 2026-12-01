@@ -6,10 +6,6 @@ paper *"Win the Whole, Not Every Individual: Efficient Compression of a
 Multi-Agent System"*; its held-out `test_v2` split is the paper's
 final-test benchmark.
 
-> This dataset is also published as a **standalone repository** — the
-> copy staged inside the MASQ codebase is git-ignored there and lives
-> here only until the standalone repo is created.
-
 ## Generation rules (v1.1)
 
 - Initial integer x₀ ~ Uniform{2, ..., 30}.
